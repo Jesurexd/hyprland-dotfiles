@@ -231,7 +231,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Menú interactivo de captura de pantalla
 hl.bind("Print", hl.dsp.exec_cmd("~/utilidades/sources/captura_menu.sh"))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(os.getenv("HOME") .. "/.config/hypr/themes/selector.py"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("python3 " .. os.getenv("HOME") .. "/.config/hypr/themes/theme_gui_qt.py"))
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())

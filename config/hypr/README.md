@@ -22,3 +22,8 @@
 
 ## Pendiente para futuras iteraciones
 - Integraciones opcionales adicionales (por ejemplo, Kitty u Oh My Shell) y detección personalizada de herramientas preferidas del usuario.
+
+## Atajo y estado estable
+- Atajo principal: `Mod + T` lanza `themes/theme_gui_qt.py`.
+- Fondo de `mc_us`: `fondo.png` (3840x2160) verificado sin chunks `tEXt`/`zTXt`/`iTXt`/`eXIf`.
+- Próximas integraciones futuras: evaluar configuración de explorador de archivos (Thunar o Dolphin) y opciones extra.
