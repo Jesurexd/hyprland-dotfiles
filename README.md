@@ -26,16 +26,15 @@ Configuración personal y gestor de temas para **Hyprland** en **Arch Linux**, c
 - Atajo principal: `Mod + T` lanza `config/hypr/themes/theme_gui_qt.py`.
 - Si no tienes el atajo bindeado o conservas tu propia configuración de Hyprland sin copiar `hyprland.lua`, ejecuta `python3 ~/.config/hypr/themes/theme_gui_qt.py` directamente o agrega el bind manualmente.
 
-## Previews de los temas actuales
+## Demostraciones / Previews de los temas actuales
 - **cleanwhite:**
-  ![cleanwhite](config/hypr/themes/cleanwhite/fondo.png)
+  ![cleanwhite](config/hypr/themes/cleanwhite/preview.png)
 - **cyberpunk:**
-  ![cyberpunk](config/hypr/themes/cyberpunk/fondo.jpg)
+  ![cyberpunk](config/hypr/themes/cyberpunk/preview.png)
 - **mc_us:**
-  ![mc_us](config/hypr/themes/mc_us/fondo.png)
+  ![mc_us](config/hypr/themes/mc_us/preview.png)
 - **pixel:**
-  ![pixel](config/hypr/themes/pixel/fondo.jpg)
+  ![pixel](config/hypr/themes/pixel/preview.png)
 
 ## Pendiente para futuras iteraciones
 - Integraciones opcionales adicionales (por ejemplo, Kitty u Oh My Shell), detección personalizada de herramientas preferidas del usuario y evaluación de configuraciones de exploradores de archivos (Thunar o Dolphin).
-- Detalles adicionales del módulo en `config/hypr/README.md`.
