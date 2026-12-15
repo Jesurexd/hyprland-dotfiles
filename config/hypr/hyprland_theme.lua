@@ -1,0 +1,1 @@
+/home/jesus/.config/hypr/themes/active/hyprland_theme.lua

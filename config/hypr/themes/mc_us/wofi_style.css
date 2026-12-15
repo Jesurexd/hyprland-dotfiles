@@ -1,0 +1,48 @@
+window {
+    margin: 0px;
+    padding: 8px;
+    background-color: rgba(4, 32, 46, 0.85); /* Fondo oscuro profundo */
+    border: 2px solid #4fb3da; /* Borde celeste neón resaltante */
+    border-radius: 10px;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 12px;
+    color: #e1f2fa;
+    box-shadow: 0 0 16px rgba(79, 179, 218, 0.35); /* Sombra difusa sutil */
+    height: auto;
+}
+
+#input {
+    margin: 4px;
+    padding: 6px 10px;
+    border: 1px solid rgba(79, 179, 218, 0.4);
+    color: #e1f2fa;
+    background-color: rgba(10, 60, 85, 0.5); /* Buscador más oscuro y translúcido */
+    border-radius: 6px;
+}
+
+#inner-box {
+    margin: 4px;
+    background-color: transparent;
+}
+
+#outer-box {
+    margin: 0px;
+    padding: 4px;
+    background-color: transparent;
+}
+
+#text {
+    margin: 4px 8px;
+    color: #e1f2fa;
+}
+
+#text:selected {
+    color: #04202e;
+    font-weight: bold;
+}
+
+#entry:selected {
+    background-color: #4fb3da;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(79, 179, 218, 0.6);
+}

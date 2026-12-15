@@ -1,0 +1,8 @@
+# Cachés de Python y temporales
+__pycache__/
+*.py[cod]
+*.bak*
+*.tmp
+*.swp
+*~
+*.log

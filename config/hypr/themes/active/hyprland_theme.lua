@@ -1,0 +1,1 @@
+/home/jesus/.config/hypr/themes/cleanwhite/hyprland_theme.lua

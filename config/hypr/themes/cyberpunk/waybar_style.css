@@ -1,0 +1,109 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(18, 18, 24, 0.90);
+    border-bottom: 2px solid rgba(147, 112, 219, 0.4);
+    color: #e0e0e0;
+}
+
+.modules-left, .modules-center, .modules-right {
+    background: rgba(28, 28, 38, 0.7);
+    margin: 4px 6px;
+    padding: 0 6px;
+    border-radius: 8px;
+    border: 1px solid rgba(147, 112, 219, 0.2);
+}
+
+#window {
+    padding: 0 8px;
+    color: #b388ff;
+    font-weight: normal;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #8a8a9b;
+    border-radius: 4px;
+    margin: 3px 2px;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: rgba(147, 112, 219, 0.35);
+    box-shadow: 0 0 6px rgba(147, 112, 219, 0.5);
+}
+
+#workspaces button:hover {
+    background: rgba(147, 112, 219, 0.15);
+    color: #d1c4e9;
+}
+
+#cpu {
+    color: #9370db;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#memory {
+    color: #8be9fd;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#temperature {
+    color: #50fa7b;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#temperature.warning {
+    color: #f1fa8c;
+}
+
+#temperature.critical {
+    color: #ff5555;
+}
+
+#network {
+    color: #d1c4e9;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#pulseaudio {
+    color: #bd93f9;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#backlight {
+    color: #f8f8f2;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#battery {
+    color: #ffb86c;
+    padding: 0 8px;
+    margin: 3px 2px;
+}
+
+#clock {
+    color: #ffffff;
+    background: rgba(147, 112, 219, 0.25);
+    padding: 0 10px;
+    margin: 3px 2px;
+    border-radius: 4px;
+}
+
+#tray {
+    background: rgba(0, 0, 0, 0.2);
+    margin: 4px 6px;
+    padding: 0 8px;
+    border-radius: 6px;
+}
