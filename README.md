@@ -2,6 +2,13 @@
 
 Configuración personal y gestor de temas para **Hyprland** en **Arch Linux**, con motor en Python (`config/hypr/themes/selector.py`), interfaz en PyQt6 (`config/hypr/themes/theme_gui_qt.py`) y script de instalación (`config/hypr/install.sh`). Proyecto desarrollado mediante **vibecoding** con auditoría y revisión manual.
 
+## Instalación
+
+```bash
+git clone https://github.com/Jesurexd/hyprland-dotfiles.git ~/dotfiles
+bash ~/dotfiles/config/hypr/install.sh
+```
+
 ## Qué gestiona
 - Componentes de tema: `wallpaper`, `foot`, `waybar`, `wofi`, `hyprland`, `mako`.
 - Motor CLI: `config/hypr/themes/selector.py` (crea enlaces simbólicos dinámicos usando el `$HOME` del usuario actual).
