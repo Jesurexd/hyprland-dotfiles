@@ -233,8 +233,6 @@ hl.bind("Print", hl.dsp.exec_cmd("~/utilidades/sources/captura_menu.sh"))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(os.getenv("HOME") .. "/.config/hypr/themes/selector.py"))
 
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("pkill waybar || waybar"))
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waypaper"))
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 
@@ -333,13 +331,6 @@ hl.window_rule({
 })
 
 -- Reglas de ventana personalizadas
-hl.window_rule({
-    name  = "waypaper-floating",
-    match = { class = "^(waypaper)$" },
-    float = true,
-    center = true,
-    size  = "900 600",
-})
 
 hl.window_rule({
     name  = "floating-apps",
