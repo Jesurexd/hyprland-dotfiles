@@ -315,14 +315,22 @@ def apply_foot(target_dir: Path, use_wal: bool) -> bool:
 
 
 def apply_waybar(target_dir: Path) -> bool:
-    """Enlaza estilo y configuración de Waybar para el tema."""
+    """Enlaza estilo y configuración de Waybar (usa waybar_base.jsonc si el tema no trae config propia)."""
     ok_style = link_file(
         target_dir / "waybar_style.css",
         ACTIVE_DIR / "waybar_style.css",
         HOME / ".config" / "waybar" / "style.css",
     )
+    theme_cfg = target_dir / "waybar_config.jsonc"
+    fallback_cfg = THEMES_DIR / "waybar_base.jsonc"
+    if theme_cfg.is_file():
+        cfg_src = theme_cfg
+    else:
+        log(f"No hay waybar_config.jsonc en {target_dir}; usando base: {fallback_cfg}")
+        cfg_src = fallback_cfg
+
     ok_cfg = link_file(
-        target_dir / "waybar_config.jsonc",
+        cfg_src,
         ACTIVE_DIR / "waybar_config.jsonc",
         HOME / ".config" / "waybar" / "config.jsonc",
     )
